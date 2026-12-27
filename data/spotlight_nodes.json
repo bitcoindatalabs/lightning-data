@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-27",
+    "day": "Sunday",
+    "criterion": "Capacity-Weighted Degree",
+    "alias": "ACINQ",
+    "pub_key": "03864ef025fde8fb587d989186ce6a4a186895ee44a926bfc370e2c366597a3f8f",
+    "pleb_rank": 1,
+    "total_capacity_sats": 21855867966,
+    "total_channels": 1770,
+    "total_capacity_rank": 4,
+    "total_channels_rank": 1,
+    "node_type": "LSP,Wallet",
+    "entity": "ACINQ",
+    "role": "",
+    "rationale": "#1 by capacity-weighted degree (channel count weighted by size), with 219 BTC across 1,770 channels.",
+    "rationale_version": 2
+  },
+  {
     "date": "2026-12-26",
     "day": "Saturday",
     "criterion": "Hidden Gem",
@@ -490,23 +507,6 @@
     "entity": "",
     "role": "",
     "rationale": "#20 by capacity, with 59 BTC across 133 channels.",
-    "rationale_version": 2
-  },
-  {
-    "date": "2026-11-26",
-    "day": "Thursday",
-    "criterion": "Centrality Bridge",
-    "alias": "Boltz",
-    "pub_key": "026165850492521f4ac8abd9bd8088123446d126f648ca35e60f88177dc149ceb2",
-    "pleb_rank": 612,
-    "total_capacity_sats": 113765720,
-    "total_channels": 115,
-    "total_capacity_rank": 421,
-    "total_channels_rank": 59,
-    "node_type": "Exchange",
-    "entity": "Boltz",
-    "role": "",
-    "rationale": "Betweenness centrality rank #10: lies on many shortest payment paths between other nodes.",
     "rationale_version": 2
   }
 ]
