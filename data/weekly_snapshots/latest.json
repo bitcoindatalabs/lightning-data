@@ -1,42 +1,33 @@
 {
   "schema": 1,
   "type": "daily_snapshot",
-  "target_date": "2026-12-25",
-  "as_of": "2026-12-25",
+  "target_date": "2026-12-26",
+  "as_of": "2026-12-26",
   "date_range": {
-    "start": "2026-12-19",
-    "end": "2026-12-25",
-    "start_formatted": "Dec 19",
-    "end_formatted": "Dec 25, 2026"
+    "start": "2026-12-20",
+    "end": "2026-12-26",
+    "start_formatted": "Dec 20",
+    "end_formatted": "Dec 26, 2026"
   },
   "metrics": {
-    "active_nodes": 13654,
-    "delta_nodes_7d": 35,
-    "delta_nodes_24h": 4,
-    "active_channels": 35771,
-    "delta_channels_7d": -141,
-    "delta_channels_24h": -5,
-    "total_capacity_sats": 300579000000,
-    "total_capacity_btc": 3005.79,
-    "delta_capacity_btc_7d": -18.99,
-    "delta_capacity_btc_24h": -8.67,
+    "active_nodes": 13647,
+    "delta_nodes_7d": 38,
+    "delta_nodes_24h": 5,
+    "active_channels": 35622,
+    "delta_channels_7d": -214,
+    "delta_channels_24h": -149,
+    "total_capacity_sats": 300887000000,
+    "total_capacity_btc": 3008.87,
+    "delta_capacity_btc_7d": -16.76,
+    "delta_capacity_btc_24h": 3.07,
     "median_channel_capacity_sats": 1000000,
-    "new_nodes_7d": 35,
-    "new_channels_7d": 1194,
-    "closed_channels_7d": 1335,
-    "new_channels_24h": 150,
-    "closed_channels_24h": 155
+    "new_nodes_7d": 38,
+    "new_channels_7d": 1179,
+    "closed_channels_7d": 1393,
+    "new_channels_24h": 147,
+    "closed_channels_24h": 296
   },
   "daily_breakdown": [
-    {
-      "date": "2026-12-19",
-      "date_formatted": "Dec 19",
-      "new_channels": 162,
-      "closed_channels": 238,
-      "capacity_added_btc": 56.81,
-      "capacity_closed_btc": 55.97,
-      "net_capacity_btc": 0.84
-    },
     {
       "date": "2026-12-20",
       "date_formatted": "Dec 20",
@@ -90,17 +81,18 @@
       "capacity_added_btc": 53.33,
       "capacity_closed_btc": 62.0,
       "net_capacity_btc": -8.67
+    },
+    {
+      "date": "2026-12-26",
+      "date_formatted": "Dec 26",
+      "new_channels": 147,
+      "closed_channels": 296,
+      "capacity_added_btc": 48.36,
+      "capacity_closed_btc": 45.29,
+      "net_capacity_btc": 3.07
     }
   ],
   "top_5_channels": [
-    {
-      "node1_pub": "034ea80f8b148c750463546bd999bf7321a0e6dfc60aaf84bd0400a2e8d376c0d5",
-      "node2_pub": "03ddf6eddb90fcdf7205f709e1ba2c21f4886a46e7a1efe5afd5c6fe310b3a965c",
-      "node1_alias": "LNBϟG [Hub-1]",
-      "node2_alias": "big_boss_node",
-      "capacity": 680170580,
-      "block_tx_output_short_id": "980805x1444x1"
-    },
     {
       "node1_pub": "02c91d6aa51aa940608b497b6beebcb1aec05be3c47704b682b3889424679ca490",
       "node2_pub": "03ddf6eddb90fcdf7205f709e1ba2c21f4886a46e7a1efe5afd5c6fe310b3a965c",
@@ -108,14 +100,6 @@
       "node2_alias": "big_boss_node",
       "capacity": 546564000,
       "block_tx_output_short_id": "981460x2439x1"
-    },
-    {
-      "node1_pub": "033e9ce4e8f0e68f7db49ffb6b9eecc10605f3f3fcb3c630545887749ab515b9c7",
-      "node2_pub": "03ddf6eddb90fcdf7205f709e1ba2c21f4886a46e7a1efe5afd5c6fe310b3a965c",
-      "node1_alias": "LNBiG [Hub-2]",
-      "node2_alias": "big_boss_node",
-      "capacity": 427155845,
-      "block_tx_output_short_id": "980806x993x1"
     },
     {
       "node1_pub": "027cd974e47086291bb8a5b0160a889c738f2712a703b8ea939985fd16f3aae67e",
@@ -132,7 +116,23 @@
       "node2_alias": "Strike",
       "capacity": 400000000,
       "block_tx_output_short_id": "981334x2805x1"
+    },
+    {
+      "node1_pub": "02a98e8c590a1b5602049d6b21d8f4c8861970aa310762f42eae1b2be88372e924",
+      "node2_pub": "03864ef025fde8fb587d989186ce6a4a186895ee44a926bfc370e2c366597a3f8f",
+      "node1_alias": "02a98e8c59...",
+      "node2_alias": "ACINQ",
+      "capacity": 353241678,
+      "block_tx_output_short_id": "981003x1407x0"
+    },
+    {
+      "node1_pub": "021c97a90a411ff2b10dc2a8e32de2f29d2fa49d41bfbb52bd416e460db0747d0d",
+      "node2_pub": "026af41af0e3861ba170cc0eef8f45a1015125dac57c28df53752dcaeea793b28f",
+      "node1_alias": "LOOP",
+      "node2_alias": "BitcoinVN 22",
+      "capacity": 210000000,
+      "block_tx_output_short_id": "981531x1217x1"
     }
   ],
-  "generated_at": "2026-12-26T13:00:18+00:00"
+  "generated_at": "2026-12-27T13:00:18+00:00"
 }
