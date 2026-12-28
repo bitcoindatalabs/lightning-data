@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-28",
+    "day": "Monday",
+    "criterion": "Highest PlebRank",
+    "alias": "bfx-lnd1",
+    "pub_key": "03cde60a6323f7122d5178255766e38114b4722ede08f7c9e0c5df9b912cc201d6",
+    "pleb_rank": 3,
+    "total_capacity_sats": 20189641465,
+    "total_channels": 465,
+    "total_capacity_rank": 5,
+    "total_channels_rank": 7,
+    "node_type": "Exchange",
+    "entity": "Bitfinex",
+    "role": "",
+    "rationale": "PlebRank #3, with 202 BTC across 465 channels.",
+    "rationale_version": 2
+  },
+  {
     "date": "2026-12-27",
     "day": "Sunday",
     "criterion": "Capacity-Weighted Degree",
@@ -490,23 +507,6 @@
     "entity": "",
     "role": "",
     "rationale": "Drawn from PlebRank #50–#200: PlebRank #132, with 8.98 BTC across 49 channels.",
-    "rationale_version": 2
-  },
-  {
-    "date": "2026-11-27",
-    "day": "Friday",
-    "criterion": "Capacity Whale",
-    "alias": "LifeIsGood",
-    "pub_key": "0391904d140fdf88d19423513945a5fcc49c606521b65a85f6d6fe46ebdd1c7665",
-    "pleb_rank": 48,
-    "total_capacity_sats": 5927604110,
-    "total_channels": 133,
-    "total_capacity_rank": 20,
-    "total_channels_rank": 48,
-    "node_type": "Routing",
-    "entity": "",
-    "role": "",
-    "rationale": "#20 by capacity, with 59 BTC across 133 channels.",
     "rationale_version": 2
   }
 ]
