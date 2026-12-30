@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-30",
+    "day": "Wednesday",
+    "criterion": "Channel Momentum",
+    "alias": "block-iad-1",
+    "pub_key": "027100442c3b79f606f80f322d98d499eefcb060599efc5d4ecb00209c2cb54190",
+    "pleb_rank": 8,
+    "total_capacity_sats": 26824237506,
+    "total_channels": 562,
+    "total_capacity_rank": 2,
+    "total_channels_rank": 4,
+    "node_type": "LSP,Routing",
+    "entity": "Block / Spiral",
+    "role": "",
+    "rationale": "Endpoint of 72 still-open channels funded in the last 7 days, #1 across the network.",
+    "rationale_version": 2
+  },
+  {
     "date": "2026-12-29",
     "day": "Tuesday",
     "criterion": "Biggest New Node",
@@ -490,23 +507,6 @@
     "entity": "",
     "role": "",
     "rationale": "PlebRank #25, with 12 BTC across 175 channels.",
-    "rationale_version": 2
-  },
-  {
-    "date": "2026-11-29",
-    "day": "Sunday",
-    "criterion": "Capacity-Weighted Degree",
-    "alias": "Nova",
-    "pub_key": "03b62dd177f6a8bd72b29a4d4d2b2eaa7fce14384c1d05e78a569a27452f20162b",
-    "pleb_rank": 44,
-    "total_capacity_sats": 3120449455,
-    "total_channels": 198,
-    "total_capacity_rank": 36,
-    "total_channels_rank": 27,
-    "node_type": "Routing",
-    "entity": "",
-    "role": "",
-    "rationale": "#24 by capacity-weighted degree (channel count weighted by size), with 31 BTC across 198 channels.",
     "rationale_version": 2
   }
 ]
