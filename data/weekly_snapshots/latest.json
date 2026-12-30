@@ -1,51 +1,33 @@
 {
   "schema": 1,
   "type": "daily_snapshot",
-  "target_date": "2026-12-26",
-  "as_of": "2026-12-26",
+  "target_date": "2026-12-28",
+  "as_of": "2026-12-28",
   "date_range": {
-    "start": "2026-12-20",
-    "end": "2026-12-26",
-    "start_formatted": "Dec 20",
-    "end_formatted": "Dec 26, 2026"
+    "start": "2026-12-22",
+    "end": "2026-12-28",
+    "start_formatted": "Dec 22",
+    "end_formatted": "Dec 28, 2026"
   },
   "metrics": {
-    "active_nodes": 13647,
-    "delta_nodes_7d": 38,
-    "delta_nodes_24h": 5,
-    "active_channels": 35622,
-    "delta_channels_7d": -214,
-    "delta_channels_24h": -149,
-    "total_capacity_sats": 300887000000,
-    "total_capacity_btc": 3008.87,
-    "delta_capacity_btc_7d": -16.76,
-    "delta_capacity_btc_24h": 3.07,
+    "active_nodes": 13646,
+    "delta_nodes_7d": 43,
+    "delta_nodes_24h": 13,
+    "active_channels": 35519,
+    "delta_channels_7d": -312,
+    "delta_channels_24h": 26,
+    "total_capacity_sats": 297552000000,
+    "total_capacity_btc": 2975.52,
+    "delta_capacity_btc_7d": -37.54,
+    "delta_capacity_btc_24h": -45.1,
     "median_channel_capacity_sats": 1000000,
-    "new_nodes_7d": 38,
-    "new_channels_7d": 1179,
-    "closed_channels_7d": 1393,
-    "new_channels_24h": 147,
-    "closed_channels_24h": 296
+    "new_nodes_7d": 43,
+    "new_channels_7d": 1239,
+    "closed_channels_7d": 1551,
+    "new_channels_24h": 212,
+    "closed_channels_24h": 186
   },
   "daily_breakdown": [
-    {
-      "date": "2026-12-20",
-      "date_formatted": "Dec 20",
-      "new_channels": 174,
-      "closed_channels": 170,
-      "capacity_added_btc": 44.26,
-      "capacity_closed_btc": 48.02,
-      "net_capacity_btc": -3.76
-    },
-    {
-      "date": "2026-12-21",
-      "date_formatted": "Dec 21",
-      "new_channels": 144,
-      "closed_channels": 153,
-      "capacity_added_btc": 50.89,
-      "capacity_closed_btc": 59.69,
-      "net_capacity_btc": -8.8
-    },
     {
       "date": "2026-12-22",
       "date_formatted": "Dec 22",
@@ -90,6 +72,24 @@
       "capacity_added_btc": 48.36,
       "capacity_closed_btc": 45.29,
       "net_capacity_btc": 3.07
+    },
+    {
+      "date": "2026-12-27",
+      "date_formatted": "Dec 27",
+      "new_channels": 166,
+      "closed_channels": 295,
+      "capacity_added_btc": 70.03,
+      "capacity_closed_btc": 58.28,
+      "net_capacity_btc": 11.75
+    },
+    {
+      "date": "2026-12-28",
+      "date_formatted": "Dec 28",
+      "new_channels": 212,
+      "closed_channels": 186,
+      "capacity_added_btc": 46.47,
+      "capacity_closed_btc": 91.57,
+      "net_capacity_btc": -45.1
     }
   ],
   "top_5_channels": [
@@ -106,8 +106,8 @@
       "node2_pub": "03c8e5f583585cac1de2b7503a6ccd3c12ba477cfd139cd4905be504c2f48e86bd",
       "node1_alias": "lndus0.zaphq.io",
       "node2_alias": "Strike",
-      "capacity": 424457850,
-      "block_tx_output_short_id": "981109x1825x1"
+      "capacity": 421637188,
+      "block_tx_output_short_id": "981196x1403x0"
     },
     {
       "node1_pub": "021c97a90a411ff2b10dc2a8e32de2f29d2fa49d41bfbb52bd416e460db0747d0d",
@@ -118,21 +118,21 @@
       "block_tx_output_short_id": "981334x2805x1"
     },
     {
-      "node1_pub": "02a98e8c590a1b5602049d6b21d8f4c8861970aa310762f42eae1b2be88372e924",
-      "node2_pub": "03864ef025fde8fb587d989186ce6a4a186895ee44a926bfc370e2c366597a3f8f",
-      "node1_alias": "02a98e8c59...",
-      "node2_alias": "ACINQ",
-      "capacity": 353241678,
-      "block_tx_output_short_id": "981003x1407x0"
+      "node1_pub": "0221dfb214d00f4cd9008de665443702e3014bf2573ef78d6de0de8e2041d84fe4",
+      "node2_pub": "02757afbc23eafd8c8ffb02fbf92c8ee6bcceb29fbff4d12087f8191a49dc57ef4",
+      "node1_alias": "lab-eclair-mainnet",
+      "node2_alias": "BitGo Routing Node",
+      "capacity": 332987527,
+      "block_tx_output_short_id": "981889x1892x1"
     },
     {
-      "node1_pub": "021c97a90a411ff2b10dc2a8e32de2f29d2fa49d41bfbb52bd416e460db0747d0d",
-      "node2_pub": "026af41af0e3861ba170cc0eef8f45a1015125dac57c28df53752dcaeea793b28f",
-      "node1_alias": "LOOP",
-      "node2_alias": "BitcoinVN 22",
-      "capacity": 210000000,
-      "block_tx_output_short_id": "981531x1217x1"
+      "node1_pub": "0221dfb214d00f4cd9008de665443702e3014bf2573ef78d6de0de8e2041d84fe4",
+      "node2_pub": "024c08d7cded0993167094b1b941ec58ff594951c94094e916220f26dc2055f5ea",
+      "node1_alias": "lab-eclair-mainnet",
+      "node2_alias": "Coinduit",
+      "capacity": 224400000,
+      "block_tx_output_short_id": "981909x1405x1"
     }
   ],
-  "generated_at": "2026-12-27T13:00:18+00:00"
+  "generated_at": "2026-12-29T13:00:18+00:00"
 }
