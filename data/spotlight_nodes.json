@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-31",
+    "day": "Thursday",
+    "criterion": "Centrality Bridge",
+    "alias": "Megalith LSP",
+    "pub_key": "038a9e56512ec98da2b5789761f7af8f280baf98a09282360cd6ff1381b5e889bf",
+    "pleb_rank": 122,
+    "total_capacity_sats": 595622567,
+    "total_channels": 144,
+    "total_capacity_rank": 151,
+    "total_channels_rank": 40,
+    "node_type": "LSP",
+    "entity": "Megalithic.me",
+    "role": "",
+    "rationale": "Betweenness centrality rank #19: lies on many shortest payment paths between other nodes.",
+    "rationale_version": 2
+  },
+  {
     "date": "2026-12-30",
     "day": "Wednesday",
     "criterion": "Channel Momentum",
@@ -490,23 +507,6 @@
     "entity": "",
     "role": "",
     "rationale": "#1 by capacity among 41 nodes first seen in the last 7 days (Nov 25): 3.41 BTC across 10 channels.",
-    "rationale_version": 2
-  },
-  {
-    "date": "2026-11-30",
-    "day": "Monday",
-    "criterion": "Highest PlebRank",
-    "alias": "Shockwave Rider",
-    "pub_key": "03e9c99fddf5aaa60e22c166622206947b1fb14ae2926f550f837af6aa83556bb8",
-    "pleb_rank": 25,
-    "total_capacity_sats": 1248677865,
-    "total_channels": 175,
-    "total_capacity_rank": 71,
-    "total_channels_rank": 31,
-    "node_type": "",
-    "entity": "",
-    "role": "",
-    "rationale": "PlebRank #25, with 12 BTC across 175 channels.",
     "rationale_version": 2
   }
 ]
