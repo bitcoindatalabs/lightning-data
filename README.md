@@ -1,62 +1,28 @@
 # lightning-data
 
-The canonical data repository for **[lightning.bitcoindatalabs.org](https://lightning.bitcoindatalabs.org)** (PlebDashboard-LN) and the Bitcoin Data Labs Lightning Network intelligence suite.
+The single canonical data repository and static CDN for **[lightning.bitcoindatalabs.org](https://lightning.bitcoindatalabs.org)** (`plebdashboard-ln`), **[bitcoindatalabs.org/ln-graph-viz](https://bitcoindatalabs.org/ln-graph-viz/)**, and the Bitcoin Data Labs Lightning Network intelligence suite.
 
-Mirrors the architectural pattern established by `orange-dev-data`, serving as the curated source of truth for network profiles, rankings, graph topologies, and periodic snapshots.
-
----
-
-## Directory Structure
-
-```
-lightning-data/
-├── README.md
-├── .gitignore
-├── data/
-│   ├── node_rank.parquet           # Precomputed PlebRank & centrality rankings
-│   ├── node_profile.parquet        # Enriched node metrics, aliases, capacities, channels
-│   ├── channel_profile.parquet     # Channel capacities, fee policies, age, endpoints
-│   ├── node_feature.parquet        # Specialized node features and attributes
-│   ├── ln_node_types.json          # Curated node entity and role classifications
-│   ├── featured_node.json          # Featured spotlight nodes
-│   ├── graph/                      # Network graph topology datasets (Sigma.js)
-│   │   ├── gall.json               # Full network graph
-│   │   ├── ghigh.json              # Highway + freeway subgraphs
-│   │   └── gfree.json              # Freeway-only backbone subgraphs
-│   └── weekly_snapshots/           # Historical & latest network summaries
-│       ├── latest.json             # Most recent weekly snapshot
-│       └── weekly_YYYYMMDD.json    # Weekly historical archive
-├── scripts/                        # Data generation, ETL, and sync scripts
-└── metadata/                       # Schema definitions and data dictionaries
-```
+Mirrors the architecture of `orange-dev-data` while eliminating binary git bloat:
+- **Small human-readable JSONs** (`reports/`, `daily_snapshot.json`, `spotlight_nodes.json`, `weekly_snapshots/`, `ln_node_types.json`, `featured_node.json`) live in `main` with clean text diffs.
+- **Versioned binary Parquet tables & large Sigma graph JSONs** (`node_profile.parquet`, `channel_profile.parquet`, `node_rank.parquet`, `node_feature.parquet`, `gfree.json`, `ghigh.json`, `gall.json`) are published to immutable dated **GitHub Releases** (`ln-YYYY-MM-DD`).
+- **Live Browser CDN (CORS `*`):** GitHub Actions automatically combines `main` JSONs + the latest `ln-*` Release and publishes everything to:
+  **`https://bitcoindatalabs.org/lightning-data/data/`**
 
 ---
 
-## Datasets Overview
+## Live CDN Endpoints
 
-| Dataset | Format | Refresh Cadence | Purpose |
-|---|---|---|---|
-| `node_rank.parquet` | Parquet | Weekly | Power rankings, centrality scores, percentile distributions |
-| `node_profile.parquet` | Parquet | Weekly | Node explorer, search index, comprehensive node metrics |
-| `channel_profile.parquet` | Parquet | Weekly | Channel explorer, fee analysis, liquidity metrics |
-| `node_feature.parquet` | Parquet | Weekly | Connectivity, clustering coefficients, operational flags |
-| `ln_node_types.json` | JSON | Continuous / Manual | Entity tagging (Exchanges, LSPs, Wallets, Routing Nodes) |
-| `featured_node.json` | JSON | Daily / Weekly | Curated spotlight nodes for the homepage |
-| `graph/*.json` | JSON | Weekly | High-performance graph visualization payloads |
-| `weekly_snapshots/` | JSON | Weekly | Weekly wrap reporting and historical trend telemetry |
+| File | URL | Cadence |
+|---|---|---|
+| Release Metadata | `https://bitcoindatalabs.org/lightning-data/data/release_meta.json` | Daily |
+| Daily KPI Snapshot | `https://bitcoindatalabs.org/lightning-data/data/daily_snapshot.json` | Daily |
+| Weekly & Monthly Reports | `https://bitcoindatalabs.org/lightning-data/data/reports/manifest.json` | Weekly / Monthly |
+| Node Spotlight & Entity Types | `https://bitcoindatalabs.org/lightning-data/data/spotlight_nodes.json`, `ln_node_types.json` | Daily |
+| Node & Channel Parquets | `https://bitcoindatalabs.org/lightning-data/data/{node_profile,channel_profile,node_rank,node_feature}.parquet` | Daily |
+| Graph Viz Topologies | `https://bitcoindatalabs.org/lightning-data/data/graph/{gfree,ghigh,gall}.json` | Daily |
 
----
-
-## Data Pipeline & Sync Workflow
-
-1. **Analysis & Ingestion:** `LightningDS` computes centrality metrics, rankings, and channel topologies from raw gossip data into `Lightning/Data/parquet/`.
-2. **Staging:** Data is published and versioned in `lightning-data`.
-3. **Distribution (Option B):** Automated sync tasks push updated datasets into `plebdashboard-ln/data/` for zero-latency, local client delivery.
-
----
+Historical dated Parquet & graph archives are preserved under [GitHub Releases](https://github.com/bitcoindatalabs/lightning-data/releases).
 
 ## License
 
-Data: [CC BY 4.0](LICENSE). Free to use, including commercially, with credit: "Source: Bitcoin Data Labs
-(bitcoindatalabs.org)". The helper script in `scripts/` is MIT-licensed. Node aliases and other fields announced over
-Lightning gossip are public network data.
+Data: [CC BY 4.0](LICENSE). Credit: `Source: Bitcoin Data Labs (bitcoindatalabs.org)`. Helper scripts: MIT.

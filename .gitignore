@@ -1,19 +1,7 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.env
-venv/
-env/
-
-# OS / Editor
 .DS_Store
-Thumbs.db
-.vscode/
-.idea/
-
-# Temp files
-*.tmp
-tmp/
-logs/
+__pycache__/
+*.pyc
+# Binary Parquets & large Sigma graph JSONs are published via GitHub Releases (ln-YYYY-MM-DD)
+# and served with CORS at https://bitcoindatalabs.org/lightning-data/data/
+data/*.parquet
+data/graph/*.json

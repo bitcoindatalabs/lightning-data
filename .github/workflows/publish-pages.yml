@@ -1,0 +1,117 @@
+name: Publish Lightning Data to GitHub Pages CDN
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "data/**"
+      - ".github/workflows/publish-pages.yml"
+  release:
+    types: [published, edited]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main (text JSON snapshots & reports)
+        uses: actions/checkout@v4
+
+      - name: Assemble _site/data from main JSONs + latest ln-* Release binaries
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p _site/data/graph
+          touch _site/.nojekyll
+          # Copy all tracked JSONs (reports/, daily_snapshot.json, spotlight_nodes.json, weekly_snapshots/, etc.)
+          cp -a data/. _site/data/
+
+          # Find latest ln-* release tag
+          TAG=$(gh release list --repo "${{ github.repository }}" --limit 30 --json tagName,isDraft,isPrerelease \
+            --jq '[.[] | select(.isDraft == false and .isPrerelease == false and (.tagName | startswith("ln-")))] | .[0].tagName')
+          if [ -z "$TAG" ] || [ "$TAG" = "null" ]; then
+            echo "ERROR: No published ln-* release found"
+            exit 1
+          fi
+          echo "Downloading binary assets from release: $TAG"
+          mkdir -p /tmp/ln_assets
+          gh release download "$TAG" --repo "${{ github.repository }}" --dir /tmp/ln_assets --clobber
+
+          for f in channel_profile.parquet node_profile.parquet node_rank.parquet node_feature.parquet; do
+            if [ -f "/tmp/ln_assets/$f" ]; then
+              mv "/tmp/ln_assets/$f" "_site/data/$f"
+            else
+              echo "ERROR: Missing expected asset $f in release $TAG"
+              exit 1
+            fi
+          done
+          for g in gall.json gfree.json ghigh.json; do
+            if [ -f "/tmp/ln_assets/$g" ]; then
+              mv "/tmp/ln_assets/$g" "_site/data/graph/$g"
+            else
+              echo "ERROR: Missing expected graph asset $g in release $TAG"
+              exit 1
+            fi
+          done
+
+          # Emit lightweight release metadata + clean index landing page
+          python3 - "$TAG" << "PY"
+          import json, sys
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          tag = sys.argv[1]
+          root = Path("_site/data")
+          files = sorted(str(p.relative_to(root)) for p in root.rglob("*") if p.is_file())
+          meta = {
+              "release_tag": tag,
+              "deployed_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "cdn_base": "https://bitcoindatalabs.org/lightning-data/data/",
+              "release_url": f"https://github.com/bitcoindatalabs/lightning-data/releases/tag/{tag}",
+              "file_count": len(files),
+              "files": files,
+          }
+          (root / "release_meta.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
+          PY
+
+          cat > _site/index.html << "HTML"
+          <!doctype html>
+          <html lang="en"><head><meta charset="utf-8"><title>Bitcoin Data Labs — Lightning Data CDN</title>
+          <meta name="viewport" content="width=device-width,initial-scale=1">
+          <style>body{font-family:system-ui,-apple-system,sans-serif;max-width:760px;margin:48px auto;padding:0 20px;line-height:1.6;color:#111}code{background:#f3f4f6;padding:2px 6px;border-radius:4px}a{color:#f7931a}</style>
+          </head><body>
+          <h1>Bitcoin Data Labs — Lightning Data</h1>
+          <p>Canonical static CDN for <a href="https://lightning.bitcoindatalabs.org/">lightning.bitcoindatalabs.org</a> and <a href="https://github.com/bitcoindatalabs/lightning-data">bitcoindatalabs/lightning-data</a>.</p>
+          <ul>
+            <li><a href="data/release_meta.json">data/release_meta.json</a> — Latest snapshot tag &amp; file index</li>
+            <li><a href="data/daily_snapshot.json">data/daily_snapshot.json</a> — Daily LN KPIs &amp; 7d flows</li>
+            <li><a href="data/reports/manifest.json">data/reports/manifest.json</a> — Weekly &amp; Monthly LN reports</li>
+            <li><code>data/node_profile.parquet</code>, <code>data/channel_profile.parquet</code>, <code>data/node_rank.parquet</code>, <code>data/node_feature.parquet</code></li>
+            <li><code>data/graph/gfree.json</code>, <code>data/graph/ghigh.json</code>, <code>data/graph/gall.json</code></li>
+          </ul>
+          <p>Historical dated binary snapshots live under <a href="https://github.com/bitcoindatalabs/lightning-data/releases">GitHub Releases</a>. License: CC BY 4.0.</p>
+          </body></html>
+          HTML
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "./_site"
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

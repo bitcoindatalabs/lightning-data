@@ -1,0 +1,454 @@
+{
+ "schema": 1,
+ "type": "weekly",
+ "id": "2026-12-27",
+ "label": "Dec 21 – Dec 27, 2026",
+ "headline": "Net -1.24 BTC this week: first net outflow since the week ending Dec 13",
+ "period": {
+  "start": "2026-12-21",
+  "end": "2026-12-27",
+  "timezone": "UTC"
+ },
+ "baseline": {
+  "as_of": "2026-12-27",
+  "channels": 35493,
+  "capacity_btc": 3020.62,
+  "nodes": 13646
+ },
+ "totals": {
+  "opened": 1171,
+  "opened_btc": 401.74,
+  "closed": 1518,
+  "closed_btc": 402.98,
+  "net_btc": -1.24,
+  "net_channels": -347,
+  "median_new_channel_sats": 16700000,
+  "median_lifespan_days": 37
+ },
+ "close_types": {
+  "available": true,
+  "mutual": 1264,
+  "force": 254,
+  "splice": 4,
+  "breach": 0,
+  "mutual_pct": 83,
+  "force_pct": 17
+ },
+ "kpis": {
+  "net_btc": {
+   "value": -1.24,
+   "median": -24.16,
+   "delta": 22.92
+  },
+  "opens": {
+   "value": 1171,
+   "median": 1196.5,
+   "delta": -25.5
+  },
+  "closes": {
+   "value": 1518,
+   "median": 1362.5,
+   "delta": 155.5
+  },
+  "force_pct": {
+   "value": 16.7,
+   "median": 12.25,
+   "delta": 4.45
+  }
+ },
+ "baseline_weeks": 8,
+ "series": [
+  {
+   "week_end": "2026-10-04",
+   "label": "Oct 04",
+   "opens": 1340,
+   "opened_btc": 504.98,
+   "closes": 1357,
+   "closed_btc": 491.49,
+   "net_btc": 13.49,
+   "net_channels": -17,
+   "force_pct": 17.8
+  },
+  {
+   "week_end": "2026-10-11",
+   "label": "Oct 11",
+   "opens": 1386,
+   "opened_btc": 583.43,
+   "closes": 1603,
+   "closed_btc": 701.63,
+   "net_btc": -118.2,
+   "net_channels": -217,
+   "force_pct": 17.2
+  },
+  {
+   "week_end": "2026-10-18",
+   "label": "Oct 18",
+   "opens": 1093,
+   "opened_btc": 454.22,
+   "closes": 1390,
+   "closed_btc": 533.97,
+   "net_btc": -79.75,
+   "net_channels": -297,
+   "force_pct": 15.1
+  },
+  {
+   "week_end": "2026-10-25",
+   "label": "Oct 25",
+   "opens": 1159,
+   "opened_btc": 550.96,
+   "closes": 1456,
+   "closed_btc": 645.28,
+   "net_btc": -94.32,
+   "net_channels": -297,
+   "force_pct": 16.4
+  },
+  {
+   "week_end": "2026-11-01",
+   "label": "Nov 01",
+   "opens": 1290,
+   "opened_btc": 547.56,
+   "closes": 2015,
+   "closed_btc": 768.63,
+   "net_btc": -221.07,
+   "net_channels": -725,
+   "force_pct": 17.6
+  },
+  {
+   "week_end": "2026-11-08",
+   "label": "Nov 08",
+   "opens": 1229,
+   "opened_btc": 390.86,
+   "closes": 3244,
+   "closed_btc": 401.44,
+   "net_btc": -10.58,
+   "net_channels": -2015,
+   "force_pct": 58.5
+  },
+  {
+   "week_end": "2026-11-15",
+   "label": "Nov 15",
+   "opens": 1203,
+   "opened_btc": 505.31,
+   "closes": 1300,
+   "closed_btc": 498.72,
+   "net_btc": 6.59,
+   "net_channels": -97,
+   "force_pct": 13.0
+  },
+  {
+   "week_end": "2026-11-22",
+   "label": "Nov 22",
+   "opens": 996,
+   "opened_btc": 419.76,
+   "closes": 1314,
+   "closed_btc": 564.79,
+   "net_btc": -145.03,
+   "net_channels": -318,
+   "force_pct": 10.8
+  },
+  {
+   "week_end": "2026-11-29",
+   "label": "Nov 29",
+   "opens": 1037,
+   "opened_btc": 397.69,
+   "closes": 984,
+   "closed_btc": 435.43,
+   "net_btc": -37.74,
+   "net_channels": 53,
+   "force_pct": 11.5
+  },
+  {
+   "week_end": "2026-12-06",
+   "label": "Dec 06",
+   "opens": 1240,
+   "opened_btc": 532.04,
+   "closes": 1411,
+   "closed_btc": 538.33,
+   "net_btc": -6.29,
+   "net_channels": -171,
+   "force_pct": 8.3
+  },
+  {
+   "week_end": "2026-12-13",
+   "label": "Dec 13",
+   "opens": 1165,
+   "opened_btc": 424.59,
+   "closes": 1506,
+   "closed_btc": 494.58,
+   "net_btc": -69.99,
+   "net_channels": -341,
+   "force_pct": 15.1
+  },
+  {
+   "week_end": "2026-12-20",
+   "label": "Dec 20",
+   "opens": 1190,
+   "opened_btc": 355.37,
+   "closes": 1239,
+   "closed_btc": 320.49,
+   "net_btc": 34.88,
+   "net_channels": -49,
+   "force_pct": 11.2
+  },
+  {
+   "week_end": "2026-12-27",
+   "label": "Dec 27",
+   "opens": 1171,
+   "opened_btc": 401.74,
+   "closes": 1518,
+   "closed_btc": 402.98,
+   "net_btc": -1.24,
+   "net_channels": -347,
+   "force_pct": 16.7
+  }
+ ],
+ "daily": {
+  "dates": [
+   "2026-12-21",
+   "2026-12-22",
+   "2026-12-23",
+   "2026-12-24",
+   "2026-12-25",
+   "2026-12-26",
+   "2026-12-27"
+  ],
+  "labels": [
+   "Mon 21",
+   "Tue 22",
+   "Wed 23",
+   "Thu 24",
+   "Fri 25",
+   "Sat 26",
+   "Sun 27"
+  ],
+  "opened": [
+   144,
+   191,
+   189,
+   184,
+   150,
+   147,
+   166
+  ],
+  "closed": [
+   153,
+   173,
+   210,
+   236,
+   155,
+   296,
+   295
+  ]
+ },
+ "movers": {
+  "adders": [
+   {
+    "pub": "02911971f5d6866013f462996776e79527cb4fcef37f43cd274a4863e2ef160e5c",
+    "name": "the LN neuro interface",
+    "named": true,
+    "net_btc": 19.03,
+    "net_n": 16,
+    "opened_n": 16,
+    "opened_btc": 19.03,
+    "closed_n": 0,
+    "closed_btc": 0.0,
+    "force_closed_n": 0
+   },
+   {
+    "pub": "0256ccca46170ff4b1ef54dd51a36ae309e5d139122dea89dfb64d07b8ad2f4b94",
+    "name": "Unnamed node",
+    "named": false,
+    "net_btc": 13.0,
+    "net_n": 13,
+    "opened_n": 42,
+    "opened_btc": 42.0,
+    "closed_n": 29,
+    "closed_btc": 29.0,
+    "force_closed_n": 0
+   },
+   {
+    "pub": "0221dfb214d00f4cd9008de665443702e3014bf2573ef78d6de0de8e2041d84fe4",
+    "name": "lab-eclair-mainnet",
+    "named": true,
+    "net_btc": 11.53,
+    "net_n": 21,
+    "opened_n": 21,
+    "opened_btc": 11.53,
+    "closed_n": 0,
+    "closed_btc": 0.0,
+    "force_closed_n": 0
+   },
+   {
+    "pub": "037f990e61acee8a7697966afd29dd88f3b1f8a7b14d625c4f8742bd952003a590",
+    "name": "fixedfloat.com",
+    "named": true,
+    "net_btc": 11.08,
+    "net_n": 12,
+    "opened_n": 28,
+    "opened_btc": 22.56,
+    "closed_n": 16,
+    "closed_btc": 11.49,
+    "force_closed_n": 0
+   },
+   {
+    "pub": "03632f5c3e45832ddf045469f117b503764ad71866d961ae5ec8df2c4378ac019a",
+    "name": "Julia⚡️LND01",
+    "named": true,
+    "net_btc": 9.7,
+    "net_n": 8,
+    "opened_n": 13,
+    "opened_btc": 11.5,
+    "closed_n": 5,
+    "closed_btc": 1.8,
+    "force_closed_n": 0
+   }
+  ],
+  "reducers": [
+   {
+    "pub": "0294ac3e099def03c12a37e30fe5364b1223fd60069869142ef96580c8439c2e0a",
+    "name": "okx",
+    "named": true,
+    "net_btc": -18.99,
+    "net_n": -52,
+    "opened_n": 4,
+    "opened_btc": 2.2,
+    "closed_n": 56,
+    "closed_btc": 21.19,
+    "force_closed_n": 0
+   },
+   {
+    "pub": "037659a0ac8eb3b8d0a720114efc861d3a940382dcfa1403746b4f8f6b2e8810ba",
+    "name": "nicehash-ln1",
+    "named": true,
+    "net_btc": -15.83,
+    "net_n": -23,
+    "opened_n": 11,
+    "opened_btc": 0.87,
+    "closed_n": 34,
+    "closed_btc": 16.7,
+    "force_closed_n": 0
+   },
+   {
+    "pub": "03a1f3afd646d77bdaf545cceaf079bab6057eae52c6319b63b5803d0989d6a72f",
+    "name": "Binance",
+    "named": true,
+    "net_btc": -14.46,
+    "net_n": -8,
+    "opened_n": 7,
+    "opened_btc": 2.81,
+    "closed_n": 15,
+    "closed_btc": 17.27,
+    "force_closed_n": 0
+   },
+   {
+    "pub": "03864ef025fde8fb587d989186ce6a4a186895ee44a926bfc370e2c366597a3f8f",
+    "name": "ACINQ",
+    "named": true,
+    "net_btc": -7.85,
+    "net_n": 3,
+    "opened_n": 56,
+    "opened_btc": 15.48,
+    "closed_n": 53,
+    "closed_btc": 23.32,
+    "force_closed_n": 4
+   },
+   {
+    "pub": "02ba54585837609251865ba9835a32fbeb07f96abc20767dedaafeb17a2e5b8acf",
+    "name": "🛡 Don Quixote Bank 🚩",
+    "named": true,
+    "net_btc": -7.7,
+    "net_n": -128,
+    "opened_n": 4,
+    "opened_btc": 0.53,
+    "closed_n": 132,
+    "closed_btc": 8.23,
+    "force_closed_n": 130
+   }
+  ]
+ },
+ "largest_channel": {
+  "short_channel_id": "981460x2439x1",
+  "capacity_sats": 546564000,
+  "node1": {
+   "pub": "02c91d6aa51aa940608b497b6beebcb1aec05be3c47704b682b3889424679ca490",
+   "name": "LNBiG [Hub-3]"
+  },
+  "node2": {
+   "pub": "03ddf6eddb90fcdf7205f709e1ba2c21f4886a46e7a1efe5afd5c6fe310b3a965c",
+   "name": "big_boss_node"
+  }
+ },
+ "mass_close_events": [
+  {
+   "date": "2026-12-23",
+   "pub": "028a3a69336f1c21b584e826293de1feb81435dcaee927e6b58dd76385142da044",
+   "name": "䷯bitcoinwell01䷯",
+   "force_closes": 25,
+   "btc": 3.61
+  },
+  {
+   "date": "2026-12-26",
+   "pub": "02ba54585837609251865ba9835a32fbeb07f96abc20767dedaafeb17a2e5b8acf",
+   "name": "🛡 Don Quixote Bank 🚩",
+   "force_closes": 129,
+   "btc": 8.15
+  }
+ ],
+ "node_of_week": {
+  "pub": "02911971f5d6866013f462996776e79527cb4fcef37f43cd274a4863e2ef160e5c",
+  "name": "the LN neuro interface",
+  "net_btc": 19.03,
+  "net_n": 16,
+  "opened_n": 16,
+  "opened_btc": 19.03,
+  "closed_n": 0,
+  "closed_btc": 0.0,
+  "closed_mutual_n": 0,
+  "closed_force_n": 0,
+  "open_channels": 16,
+  "open_capacity_btc": 19.03,
+  "tiers": {
+   "freeway": {
+    "count": 6,
+    "btc": 11.5
+   },
+   "highway": {
+    "count": 10,
+    "btc": 7.53
+   },
+   "my_way": {
+    "count": 0,
+    "btc": 0.0
+   }
+  },
+  "capacity_rank": 52,
+  "capacity_rank_week_ago": null,
+  "client": "LND",
+  "top_new_peers": [
+   {
+    "pub": "03c8e5f583585cac1de2b7503a6ccd3c12ba477cfd139cd4905be504c2f48e86bd",
+    "name": "Strike",
+    "btc": 3.0,
+    "channels": 2
+   },
+   {
+    "pub": "02437c00ef5de2686a6bd60f8acb5c83d17010916010a15f479d5ef84c04f04485",
+    "name": "Kraken 🐙⚡",
+    "btc": 2.0,
+    "channels": 1
+   },
+   {
+    "pub": "02a98e8c590a1b5602049d6b21d8f4c8861970aa310762f42eae1b2be88372e924",
+    "name": "Unnamed node",
+    "btc": 2.0,
+    "channels": 1
+   }
+  ],
+  "passed_over": [],
+  "rule": "Largest net capacity added among named nodes; no repeat within 12 weeks"
+ },
+ "assets": {
+  "pdf": "https://raw.githubusercontent.com/bitcoindatalabs/bdl-report-assets/main/lightning/ln_weekly_20261227.pdf"
+ },
+ "generated_at": "2026-12-28T13:00:15+00:00"
+}

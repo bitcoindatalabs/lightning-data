@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "weekly": [
+  {
+   "id": "2026-12-27",
+   "label": "Dec 21 – Dec 27, 2026",
+   "headline": "Net -1.24 BTC this week: first net outflow since the week ending Dec 13",
+   "path": "data/reports/weekly/2026-12-27.json",
+   "pdf": "https://raw.githubusercontent.com/bitcoindatalabs/bdl-report-assets/main/lightning/ln_weekly_20261227.pdf"
+  },
+  {
+   "id": "2026-12-20",
+   "label": "Dec 14 – Dec 20, 2026",
+   "headline": "Net +34.87 BTC this week: first net inflow since the week ending Nov 15",
+   "path": "data/reports/weekly/2026-12-20.json",
+   "pdf": "https://raw.githubusercontent.com/bitcoindatalabs/bdl-report-assets/main/lightning/ln_weekly_20261220.pdf"
+  },
+  {
+   "id": "2026-12-13",
+   "label": "Dec 07 – Dec 13, 2026",
+   "headline": "Net -69.99 BTC this week: 4 straight weeks of net outflow",
+   "path": "data/reports/weekly/2026-12-13.json",
+   "pdf": "https://raw.githubusercontent.com/bitcoindatalabs/bdl-report-assets/main/lightning/ln_weekly_20261213.pdf"
+  },
+  {
+   "id": "2026-12-06",
+   "label": "Nov 30 – Dec 06, 2026",
+   "headline": "Net -6.34 BTC this week: 3 straight weeks of net outflow",
+   "path": "data/reports/weekly/2026-12-06.json",
+   "pdf": "https://raw.githubusercontent.com/bitcoindatalabs/bdl-report-assets/main/lightning/ln_weekly_20261206.pdf"
+  },
+  {
+   "id": "2026-11-29",
+   "label": "Nov 23 – Nov 29, 2026",
+   "headline": "Net -37.74 BTC this week, above the 8-week median of -87.03 BTC",
+   "path": "data/reports/weekly/2026-11-29.json",
+   "pdf": "https://raw.githubusercontent.com/bitcoindatalabs/bdl-report-assets/main/lightning/ln_weekly_20261129.pdf"
+  },
+  {
+   "id": "2026-11-22",
+   "label": "Nov 16 – Nov 22, 2026",
+   "headline": "Net -145.03 BTC this week: first net outflow since the week ending Nov 08",
+   "path": "data/reports/weekly/2026-11-22.json",
+   "pdf": "https://raw.githubusercontent.com/bitcoindatalabs/bdl-report-assets/main/lightning/ln_weekly_20261122.pdf"
+  },
+  {
+   "id": "2026-11-15",
+   "label": "Nov 09 – Nov 15, 2026",
+   "headline": "Net +6.59 BTC this week: first net inflow since the week ending Oct 04",
+   "path": "data/reports/weekly/2026-11-15.json",
+   "pdf": "https://raw.githubusercontent.com/bitcoindatalabs/bdl-report-assets/main/lightning/ln_weekly_20261115.pdf"
+  },
+  {
+   "id": "2026-11-08",
+   "label": "Nov 02 – Nov 08, 2026",
+   "headline": "Net -10.58 BTC this week: 5 straight weeks of net outflow",
+   "path": "data/reports/weekly/2026-11-08.json",
+   "pdf": "https://raw.githubusercontent.com/bitcoindatalabs/bdl-report-assets/main/lightning/ln_weekly_20261108.pdf"
+  },
+  {
+   "id": "2026-11-01",
+   "label": "Oct 26 – Nov 01, 2026",
+   "headline": "Net -221.05 BTC this week: 4 straight weeks of net outflow",
+   "path": "data/reports/weekly/2026-11-01.json",
+   "pdf": "https://raw.githubusercontent.com/bitcoindatalabs/bdl-report-assets/main/lightning/ln_weekly_20261101.pdf"
+  },
+  {
+   "id": "2026-10-25",
+   "label": "Oct 19 – Oct 25, 2026",
+   "headline": "Net -94.32 BTC this week: 3 straight weeks of net outflow",
+   "path": "data/reports/weekly/2026-10-25.json",
+   "pdf": "https://raw.githubusercontent.com/bitcoindatalabs/bdl-report-assets/main/lightning/ln_weekly_20261025.pdf"
+  },
+  {
+   "id": "2026-10-18",
+   "label": "Oct 12 – Oct 18, 2026",
+   "headline": "Net -79.77 BTC this week, below the 8-week median of -22.71 BTC",
+   "path": "data/reports/weekly/2026-10-18.json",
+   "pdf": "https://raw.githubusercontent.com/bitcoindatalabs/bdl-report-assets/main/lightning/ln_weekly_20261018.pdf"
+  },
+  {
+   "id": "2026-10-11",
+   "label": "Oct 05 – Oct 11, 2026",
+   "headline": "Net -118.20 BTC this week: first net outflow since the week ending Sep 27",
+   "path": "data/reports/weekly/2026-10-11.json",
+   "pdf": "https://raw.githubusercontent.com/bitcoindatalabs/bdl-report-assets/main/lightning/ln_weekly_20261011.pdf"
+  },
+  {
+   "id": "2026-10-04",
+   "label": "Sep 28 – Oct 04, 2026",
+   "headline": "Net +13.56 BTC this week: first net inflow since the week ending Sep 13",
+   "path": "data/reports/weekly/2026-10-04.json",
+   "pdf": "https://raw.githubusercontent.com/bitcoindatalabs/bdl-report-assets/main/lightning/ln_weekly_20261004.pdf"
+  }
+ ],
+ "monthly": [
+  {
+   "id": "2026-11",
+   "label": "November 2026",
+   "headline": null,
+   "path": "data/reports/monthly/2026-11.json",
+   "pdf": "https://raw.githubusercontent.com/bitcoindatalabs/bdl-report-assets/main/lightning/ln_monthly_digest_202611.pdf"
+  }
+ ]
+}
