@@ -6,8 +6,6 @@ on:
     paths:
       - "data/**"
       - ".github/workflows/publish-pages.yml"
-  release:
-    types: [published, edited]
   workflow_dispatch:
 
 permissions:
