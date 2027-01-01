@@ -1,5 +1,22 @@
 [
   {
+    "date": "2027-01-01",
+    "day": "Friday",
+    "criterion": "Capacity Whale",
+    "alias": "Binance",
+    "pub_key": "03a1f3afd646d77bdaf545cceaf079bab6057eae52c6319b63b5803d0989d6a72f",
+    "pleb_rank": 125,
+    "total_capacity_sats": 26734500000,
+    "total_channels": 110,
+    "total_capacity_rank": 2,
+    "total_channels_rank": 61,
+    "node_type": "Exchange,Payment",
+    "entity": "Binance",
+    "role": "",
+    "rationale": "#2 by capacity, with 267 BTC across 110 channels.",
+    "rationale_version": 2
+  },
+  {
     "date": "2026-12-31",
     "day": "Thursday",
     "criterion": "Centrality Bridge",
@@ -490,23 +507,6 @@
     "entity": "",
     "role": "",
     "rationale": "Endpoint of 44 still-open channels funded in the last 7 days, #2 across the network.",
-    "rationale_version": 2
-  },
-  {
-    "date": "2026-12-01",
-    "day": "Tuesday",
-    "criterion": "Biggest New Node",
-    "alias": "OrdinaryTreasure",
-    "pub_key": "0346307b70bf20a127288eb1a9247bbc452b220d8b2bf2e29b6e4a6055cda65681",
-    "pleb_rank": 1252,
-    "total_capacity_sats": 341000000,
-    "total_channels": 10,
-    "total_capacity_rank": 215,
-    "total_channels_rank": 757,
-    "node_type": "",
-    "entity": "",
-    "role": "",
-    "rationale": "#1 by capacity among 41 nodes first seen in the last 7 days (Nov 25): 3.41 BTC across 10 channels.",
     "rationale_version": 2
   }
 ]
