@@ -95,6 +95,13 @@
  ],
  "monthly": [
   {
+   "id": "2026-12",
+   "label": "December 2026",
+   "headline": null,
+   "path": "data/reports/monthly/2026-12.json",
+   "pdf": "https://raw.githubusercontent.com/bitcoindatalabs/bdl-report-assets/main/lightning/ln_monthly_digest_202612.pdf"
+  },
+  {
    "id": "2026-11",
    "label": "November 2026",
    "headline": null,
